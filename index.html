@@ -652,7 +652,7 @@
   <div class="foot-cols">
     <div>Honored · Empowered · Respected<br>Founded by Latasha Varnadoe-Iloabuchi</div>
     <div>
-      Questions — <a href="mailto:latasha@hausofher.org">latasha@hausofher.org</a><br>
+      Questions — <a href="mailto:hello@hausofher.org">hello@hausofher.org</a><br>
       Next chapter — <a href="https://hausofhervision.rsvpify.com/" target="_blank" rel="noopener">Fuel HER Fire · Jan 17, 2027</a>
     </div>
     <div>© 2026 Haus of Her</div>
@@ -723,8 +723,8 @@ document.querySelectorAll('section .frame').forEach(el => fio.observe(el));
 })();
 
 /* ============ join the list (hausofher-join worker → SendGrid) ============ */
-/* Posts to our Cloudflare Worker, which emails latasha@hausofher.org
-   and sends the subscriber a branded welcome email. */
+/* Posts to our Cloudflare Worker, which emails info@hausofher.org (an alias
+   of Latasha's inbox)    and sends the subscriber a branded welcome email. */
 document.getElementById('join-form').addEventListener('submit', async e => {
   e.preventDefault();
   const input = document.getElementById('join-email');

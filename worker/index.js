@@ -1,6 +1,6 @@
 /* Haus of Her — join-the-list endpoint
    POST /api/join  { "email": "...", "company": "" (honeypot) }
-   1. notifies latasha@hausofher.org of the signup
+   1. notifies info@hausofher.org (alias of Latasha's inbox) of the signup
    2. sends the subscriber a branded welcome email
    SendGrid API key lives in the SENDGRID_API_KEY worker secret (never in repo). */
 
@@ -108,7 +108,7 @@ export default {
 
     const welcomed = await sendgrid(env, {
       to: email,
-      replyTo: env.NOTIFY_EMAIL,
+      replyTo: env.REPLY_TO_EMAIL || env.FROM_EMAIL,
       subject: 'Welcome to the Haus',
       text: WELCOME_TEXT,
       html: WELCOME_HTML,

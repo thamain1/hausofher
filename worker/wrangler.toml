@@ -6,4 +6,5 @@ workers_dev = true
 
 [vars]
 FROM_EMAIL = "hello@hausofher.org"
-NOTIFY_EMAIL = "latasha@hausofher.org"
+NOTIFY_EMAIL = "info@hausofher.org"
+REPLY_TO_EMAIL = "hello@hausofher.org"
